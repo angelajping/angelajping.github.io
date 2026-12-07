@@ -1,0 +1,40 @@
+---
+layout: default
+---
+<section class="hero">
+  <img src="{{ '/images/me.jpg' | relative_url }}" alt="Photo of Angela">
+  <div>
+    <h1>Thermal and systems engineering, from wind tunnels to cold plates.</h1>
+    <p class="lede">[2-3 sentences: who you are, school and year, and what you want to work on, e.g. data center cooling efficiency and sustainable AI infrastructure.]</p>
+    <p><a href="{{ '/images/resume.pdf' | relative_url }}">Resume</a> · <a href="https://github.com/angelajping">GitHub</a> · <a href="mailto:you@example.com">Email</a></p>
+  </div>
+</section>
+
+{% assign groups = "research|Research|[One line on the lab and what you studied.],iem|IEM / FSAE|[One line on the team and your role.],summer|Summer research|[One line on the program.],fun|Fun projects|Things I designed because I wanted them to exist." | split: "," %}
+{% for g in groups %}
+{% assign parts = g | split: "|" %}
+<section>
+  <h2 id="{{ parts[0] }}">{{ parts[1] }}</h2>
+  <p class="lede">{{ parts[2] }}</p>
+  <div class="cards">
+  {% assign items = site.projects | where: "category", parts[0] | sort: "order" %}
+  {% for p in items %}
+    <a class="card" href="{{ p.url | relative_url }}">
+      {% if p.cover %}<img src="{{ p.cover | relative_url }}" alt="">{% else %}<div class="ph">Add cover image</div>{% endif %}
+      <h3>{{ p.title }}</h3>
+      <p>{{ p.summary }}</p>
+    </a>
+  {% endfor %}
+  </div>
+</section>
+{% endfor %}
+
+<section>
+  <h2 id="me">Beyond engineering</h2>
+  <p class="lede">[One line on photography, graphics, or what you like making.]</p>
+  <div class="gallery">
+    <!-- Replace each ph with: <img src="{{ '/images/photo1.jpg' | relative_url }}" alt="describe it"> -->
+    <div class="ph">Photo</div><div class="ph">Graphic</div><div class="ph">Photo</div>
+    <div class="ph">Graphic</div><div class="ph">Photo</div><div class="ph">Graphic</div>
+  </div>
+</section>

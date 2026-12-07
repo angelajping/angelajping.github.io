@@ -1,0 +1,9 @@
+title: Angela [Last name]
+description: Thermal and systems engineering portfolio
+url: "https://angelajping.github.io"
+baseurl: ""
+collections:
+  projects:
+    output: true
+    permalink: /projects/:name/
+exclude: [README.md]
