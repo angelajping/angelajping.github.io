@@ -4,13 +4,13 @@ layout: default
 <section class="hero">
   <img src="{{ '/images/me.jpg' | relative_url }}" alt="Photo of Angela">
   <div>
-    <h1>Thermal and systems engineering, from wind tunnels to cold plates.</h1>
-    <p class="lede">[2-3 sentences: who you are, school and year, and what you want to work on, e.g. data center cooling efficiency and sustainable AI infrastructure.]</p>
-    <p><a href="{{ '/images/resume.pdf' | relative_url }}">Resume</a> · <a href="https://github.com/angelajping">GitHub</a> · <a href="mailto:you@example.com">Email</a></p>
+    <h1>Mechanical Engineering Student</h1>
+    <p class="lede">I'm a mechanical engineering student at University of Illinois Urbana-Champaign. I love creating sustainable solutions and optimizing engineering systems. Currently interested in thermal-fluid systems, cooling, and renewable energy.</p>
+    <p><a href="https://www.linkedin.com/in/angela-ping">LinkedIn</a> · <a href="https://github.com/angelajping">GitHub</a> · <a href="mailto:angela07.ping@gmail.com">Email</a></p>
   </div>
 </section>
 
-{% assign groups = "research|Research|[One line on the lab and what you studied.],iem|IEM / FSAE|[One line on the team and your role.],summer|Summer research|[One line on the program.],fun|Fun projects|Things I designed because I wanted them to exist." | split: "," %}
+{% assign groups = "research|Research|[Energy Transport Research Lab (ETRL) @ UIUC, heat exchangers],iem|IEM / FSAE|[FSAE Team Cooling/Accumulator Projects],summer|Summer research|[Systems Optimization Laboratory @ National Taiwan University, autonomous vehicles and sensor fusion],fun|Fun projects|Things I designed because I wanted them to exist." | split: "," %}
 {% for g in groups %}
 {% assign parts = g | split: "|" %}
 <section>
@@ -30,8 +30,8 @@ layout: default
 {% endfor %}
 
 <section>
-  <h2 id="me">Beyond engineering</h2>
-  <p class="lede">[One line on photography, graphics, or what you like making.]</p>
+  <h2 id="me">More about me!</h2>
+  <p class="lede">In my free time, I like to do photography, make graphics, art, and skateboarding.</p>
   <div class="gallery">
     <!-- Replace each ph with: <img src="{{ '/images/photo1.jpg' | relative_url }}" alt="describe it"> -->
     <div class="ph">Photo</div><div class="ph">Graphic</div><div class="ph">Photo</div>
