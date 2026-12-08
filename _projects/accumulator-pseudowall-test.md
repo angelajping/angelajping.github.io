@@ -8,7 +8,7 @@ dates: "Fall 2026"
 role: "Lead Project"
 tools: "Creo, Arduino, Experimental Data Analysis"
 summary: "Testing airflow through the accumulator casing in different cases (pseudowall vs nonpseudowall) to lead accumulator packaging design decision."
-# cover: /images/accumulator-pseudowall-test-cover.jpg
+cover: /images/pseudowallphysical.png
 images:
   - src: /images/pseudowalldiagram.png
     alt: "Diagram of Pseudowall and Section Investigating"

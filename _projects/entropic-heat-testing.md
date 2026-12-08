@@ -8,7 +8,7 @@ dates: "Fall 2026"
 role: "Led Testing Project"
 tools: "Python, Data Analysis, Experimental Design"
 summary: "Test plan and early data for measuring entropic heat coefficient in cells for thermal model."
-# cover: /images/entropic-heat-testing-cover.jpg
+cover: /images/entropicresults.png
 images:
   - src: /images/entropicresults.png
     alt: "Results of Testing"
@@ -38,7 +38,6 @@ links:
 | Measure the dV/dT (Bernardi's coefficient) of a single cell at different SOC steps.                              | Create a higher fidelity entropic heating model.                                                                                                                                                                                    |
 | ---------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Create a linear fit of OCV vs. temperature at different SOC. In these cases, R^2 >= 0.95. Report error of slope. | Implement the dV/dT vs. SOC LUT into the cell thermal model. The relationship between dV/dT and SOC is not linear, also check sign conventions.The model with dV/dT vs SOC LUT should predict cell temperature better than without. |
-
 
 ## Result
 

@@ -8,7 +8,7 @@ dates: "Fall 2026"
 role: "Led Project"
 tools: "Creo, Excel, Python"
 summary: "Designing a cold plate and a tool to find optimal design parameters."
-# cover: /images/custom-cold-plate-cover.jpg
+cover: /images/coldplateoptimizer.png
 images:
   - src: /images/coldplatecad.png
     alt: "Custom Coldplate CAD Draft"
