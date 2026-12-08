@@ -10,7 +10,7 @@ layout: default
   </div>
 </section>
 
-{% assign groups = "research|Research|[Energy Transport Research Lab (ETRL) @ UIUC, heat exchangers],iem|IEM / FSAE|[FSAE Team Cooling/Accumulator Projects],summer|Summer research|[Systems Optimization Laboratory @ National Taiwan University, autonomous vehicles and sensor fusion],fun|Fun projects|Things I designed because I wanted them to exist." | split: "," %}
+{% assign groups = "research|Research|[Energy Transport Research Lab (ETRL) @ UIUC, heat exchangers];iem|IEM / FSAE|[FSAE Team Cooling/Accumulator Projects];summer|Summer research|[Systems Optimization Laboratory @ National Taiwan University, autonomous vehicles and sensor fusion];fun|Fun projects|Things I designed because I wanted them to exist." | split: ";" %}
 {% for g in groups %}
 {% assign parts = g | split: "|" %}
 <section>

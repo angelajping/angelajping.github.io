@@ -1,13 +1,13 @@
 ---
 layout: project
-title: "Wind tunnel experimental setup"
+title: "Wind Tunnel Experimental Setup"
 category: research
 order: 1
-org: "[Lab name]"
-dates: "[Dates]"
-role: "[Your role]"
-tools: "[CAD software]"
-summary: "CAD design of the experimental setup for [experiment]."
+org: "Energy Transport Research Lab (ETRL) / Air Conditioning Refrigeration Center (ACRC)"
+dates: "Spring 2026-Fall 2026"
+role: "Undergraduate Research Assistant"
+tools: "Creo, Parts Research"
+summary: "CAD design of the experimental setup for heat exchanger experiments."
 # cover: /images/wind-tunnel-setup-cover.jpg
 images: []
 # Example once you have photos (put files in /images):
@@ -22,10 +22,13 @@ links: []
 #     url: "https://github.com/angelajping/REPO-NAME"
 ---
 ## Goal
+
 [What problem were you solving?]
 
 ## What I did
+
 [Your method, design, or analysis.]
 
 ## Result
+
 [What you found or built.]

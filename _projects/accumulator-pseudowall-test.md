@@ -9,19 +9,19 @@ role: "Lead Project"
 tools: "Creo, Arduino, Experimental Data Analysis"
 summary: "Testing airflow through the accumulator casing in different cases (pseudowall vs nonpseudowall) to lead accumulator packaging design decision."
 # cover: /images/accumulator-pseudowall-test-cover.jpg
-images: 
-	- src: /images/pseudowalldiagram.png
+images:
+  - src: /images/pseudowalldiagram.png
     alt: "Diagram of Pseudowall and Section Investigating"
     caption: "Diagram of Pseudowall and Section Investigating"
-    - src: /images/pseudowallCAD.png
+  - src: /images/pseudowallCAD.png
     alt: "CAD of waterjet parts"
     caption: "CAD of overall frame for waterjetting"
-	-  src: /images/pseudowall1.JPG
+  - src: /images/pseudowall1.JPG
     alt: "Pitot Tubes in Physical Setup"
     caption: "Close Up View of Experimental Setup"
-  	- src: /images/pseudowallphysical.png
+  - src: /images/pseudowallphysical.png
     alt: "Physical Setup"
-  	caption: "Messy, but overview of physical setup"
+    caption: "Messy, but overview of physical setup"
 # Example once you have photos (put files in /images):
 # images:
 #   - src: /images/accumulator-pseudowall-test-1.jpg
