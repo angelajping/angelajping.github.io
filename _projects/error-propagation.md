@@ -8,14 +8,22 @@ dates: "Spring 2026-Fall 2026"
 role: "Undergraduate Research Assistant"
 tools: "[Python / MATLAB]"
 summary: "Create Python Script for data analysis including error propagation"
-# cover: /images/error-propagation-cover.jpg
-images: []
+cover: /images/error-propagation-cover.jpg
+images:
+  - src: /images/analysis_3mps.png
+    alt: "Analysis Results of 3mps Airflow"
+    caption: "Analysis Results of 3mps Airflow"
+  - src: /images/analysis_front15gpssummary.png
+    alt: "Analysis Summary"
+    caption: "Analysis Summary"
 # Example once you have photos (put files in /images):
 # images:
 #   - src: /images/error-propagation-1.jpg
 #     alt: "Describe the image"
 #     caption: "Caption"
-links: []
+links: 
+  - label: "Analysis Code on GitHub"
+    url: "https://github.com/angelajping/excel_analysis_summer_2026"
 # Example:
 # links:
 #   - label: "Code on GitHub"
