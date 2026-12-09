@@ -1,15 +1,24 @@
 ---
 layout: project
-title: "Bunny makeup organizer"
+title: "Bunny Makeup Organizer"
 category: fun
 order: 2
 org: "Personal project"
-dates: "[Dates]"
-role: "[Your role]"
-tools: "[CAD, 3D printing]"
+dates: "Free Time"
+role: "Designer"
+tools: "CAD, 3D printing"
 summary: "A makeup organizer shaped like a bunny."
 # cover: /images/bunny-makeup-organizer-cover.jpg
-images: []
+images:
+  - src: /images/originalorganizer.png
+    alt: "Original 3D Printed Organizer"
+    caption: "Original 3D Printed Organizer"
+  - src: /images/paintingorganizer.png
+    alt: "Painting the Organizer"
+    caption: "Painting the Organizer"
+  - src: /images/finalorganizer.png
+    alt: "The Final Organizer"
+    caption: "The Final Organizer"
 # Example once you have photos (put files in /images):
 # images:
 #   - src: /images/bunny-makeup-organizer-1.jpg
@@ -22,10 +31,13 @@ links: []
 #     url: "https://github.com/angelajping/REPO-NAME"
 ---
 ## Goal
-[What problem were you solving?]
+
+I had no makeup organizer so I wanted to make my own. 
 
 ## What I did
-[Your method, design, or analysis.]
+
+I designed my own makeup organizer with bunny ears on the side, 3D printed it, and painted and decorated it after. 
 
 ## Result
-[What you found or built.]
+
+See images above.

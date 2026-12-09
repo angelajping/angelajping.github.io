@@ -4,12 +4,18 @@ title: "Bunny phone stand"
 category: fun
 order: 1
 org: "Personal project"
-dates: "[Dates]"
-role: "[Your role]"
-tools: "[CAD, 3D printing]"
+dates: "Free Time"
+role: "Designing"
+tools: "CAD, 3D printing"
 summary: "A phone stand shaped like a bunny."
-# cover: /images/bunny-phone-stand-cover.jpg
-images: []
+cover: /images/bunny1.png
+images:
+  - src: /images/bunny1.png
+    alt: "Bunny Phone Stand"
+    caption: "Bunny Phone Stand"
+  - src: /images/bunny2.png
+    alt: "Bunny Phone Stand 2"
+    caption: "Bunny Phone Stand 2"
 # Example once you have photos (put files in /images):
 # images:
 #   - src: /images/bunny-phone-stand-1.jpg
@@ -22,10 +28,13 @@ links: []
 #     url: "https://github.com/angelajping/REPO-NAME"
 ---
 ## Goal
-[What problem were you solving?]
+
+I wanted a phone stand to match my makeup organizer. 
 
 ## What I did
-[Your method, design, or analysis.]
+
+I designed it on Fusion, 3D printed, and decorated. 
 
 ## Result
-[What you found or built.]
+
+See image!

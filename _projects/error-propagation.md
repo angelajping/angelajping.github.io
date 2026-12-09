@@ -8,7 +8,7 @@ dates: "Spring 2026-Fall 2026"
 role: "Undergraduate Research Assistant"
 tools: "[Python / MATLAB]"
 summary: "Create Python Script for data analysis including error propagation"
-cover: /images/error-propagation-cover.jpg
+cover: /images/analysis_3mps.jpg
 images:
   - src: /images/analysis_3mps.png
     alt: "Analysis Results of 3mps Airflow"
@@ -31,12 +31,12 @@ links:
 ---
 ## Goal
 
-[What problem were you solving?]
+Decrease data analysis time by automating bulk of the process. 
 
 ## What I did
 
-[Your method, design, or analysis.]
+Wrote a Python script that analyzes data while still intaking human input for finding the steady state. 
 
 ## Result
 
-[What you found or built.]
+Develop automated Python data analysis pipelines using CoolProp and Pandas to compute thermodynamic properties, propagate measurement uncertainty, and generate per-experiment Excel outputs from 150+ experimental sensor data sheets, cut manual analysis time from 2 hours to 15 minutes per prototype experiment.
