@@ -8,7 +8,7 @@ dates: "Spring 2026-Fall 2026"
 role: "Undergraduate Research Assistant"
 tools: "[Python / MATLAB]"
 summary: "Create Python Script for data analysis including error propagation"
-cover: /images/analysis_3mps.jpg
+cover: /images/analysis_3mps.png
 images:
   - src: /images/analysis_3mps.png
     alt: "Analysis Results of 3mps Airflow"

@@ -8,7 +8,7 @@ dates: "Free Time"
 role: "Designer"
 tools: "CAD, 3D printing"
 summary: "A makeup organizer shaped like a bunny."
-# cover: /images/bunny-makeup-organizer-cover.jpg
+cover: /images/paintingorganizer.png
 images:
   - src: /images/originalorganizer.png
     alt: "Original 3D Printed Organizer"
