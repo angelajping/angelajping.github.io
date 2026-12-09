@@ -8,13 +8,13 @@ dates: "Free Time"
 role: "Designer"
 tools: "CAD, 3D printing"
 summary: "A storage box with a bunny design."
-cover: /images/boxdesign.jpg
+cover: /images/boxdesign.JPG
 images:
-  - src: /images/boxdesign.jpg
+  - src: /images/boxdesign.JPG
     alt: "Box Design"
     caption: "Box Design"
   - src: /images/3dpbox.jpg
-    alt: "3D Printing the Box"
+    alt: "3D Printing the JPG"
     caption: "3D Printing the Box"
 # Example once you have photos (put files in /images):
 # images:

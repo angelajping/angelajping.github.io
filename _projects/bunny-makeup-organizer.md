@@ -8,15 +8,15 @@ dates: "Free Time"
 role: "Designer"
 tools: "CAD, 3D printing"
 summary: "A makeup organizer shaped like a bunny."
-cover: /images/paintingorganizer.jpg
+cover: /images/paintingorganizer.JPG
 images:
-  - src: /images/originalorganizer.jpg
+  - src: /images/originalorganizer.JPG
     alt: "Original 3D Printed Organizer"
     caption: "Original 3D Printed Organizer"
-  - src: /images/paintingorganizer.jpg
+  - src: /images/paintingorganizer.JPG
     alt: "Painting the Organizer"
     caption: "Painting the Organizer"
-  - src: /images/finalorganizer.jpg
+  - src: /images/finalorganizer.JPG
     alt: "The Final Organizer"
     caption: "The Final Organizer"
 # Example once you have photos (put files in /images):
@@ -32,11 +32,11 @@ links: []
 ---
 ## Goal
 
-I had no makeup organizer so I wanted to make my own. 
+I had no makeup organizer so I wanted to make my own.
 
 ## What I did
 
-I designed my own makeup organizer with bunny ears on the side, 3D printed it, and painted and decorated it after. 
+I designed my own makeup organizer with bunny ears on the side, 3D printed it, and painted and decorated it after.
 
 ## Result
 

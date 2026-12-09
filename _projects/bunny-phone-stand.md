@@ -8,12 +8,12 @@ dates: "Free Time"
 role: "Designing"
 tools: "CAD, 3D printing"
 summary: "A phone stand shaped like a bunny."
-cover: /images/bunny1.jpg
+cover: /images/bunny1.JPG
 images:
-  - src: /images/bunny1.jpg
+  - src: /images/bunny1.JPG
     alt: "Bunny Phone Stand"
     caption: "Bunny Phone Stand"
-  - src: /images/bunny2.jpg
+  - src: /images/bunny2.JPG
     alt: "Bunny Phone Stand 2"
     caption: "Bunny Phone Stand 2"
 # Example once you have photos (put files in /images):
@@ -29,11 +29,11 @@ links: []
 ---
 ## Goal
 
-I wanted a phone stand to match my makeup organizer. 
+I wanted a phone stand to match my makeup organizer.
 
 ## What I did
 
-I designed it on Fusion, 3D printed, and decorated. 
+I designed it on Fusion, 3D printed, and decorated.
 
 ## Result
 
