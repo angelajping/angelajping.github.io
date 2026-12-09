@@ -8,12 +8,12 @@ dates: "Summer 2026"
 role: "Researcher"
 tools: "Python, ROS 2, CAD"
 summary: "Developing a ROS 2 perception pipeline integrating stereo vision and LiDAR through late fusion for real-time detection of vehicles and pedestrians in different lighting conditions"
-cover: /images/sensorfusioncover.jpg
+cover: /images/sensorfusioncover.JPG
 images:
-  - src: /images/sensorfusioncover.png
+  - src: /images/sensorfusioncover.JPG
     alt: "Sensor Fusion Setup"
     caption: "Sensor Fusion Setup"
-  - src: /images/sensordark.png
+  - src: /images/sensordark.JPG
     alt: "Sensor Testing in the Dark"
     caption: "Sensor Testing in the Dark"
 # Example once you have photos (put files in /images):

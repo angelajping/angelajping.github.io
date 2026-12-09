@@ -8,12 +8,12 @@ dates: "Free Time"
 role: "Designing"
 tools: "CAD, 3D printing"
 summary: "A phone stand shaped like a bunny."
-cover: /images/bunny1.png
+cover: /images/bunny1.jpg
 images:
-  - src: /images/bunny1.png
+  - src: /images/bunny1.jpg
     alt: "Bunny Phone Stand"
     caption: "Bunny Phone Stand"
-  - src: /images/bunny2.png
+  - src: /images/bunny2.jpg
     alt: "Bunny Phone Stand 2"
     caption: "Bunny Phone Stand 2"
 # Example once you have photos (put files in /images):

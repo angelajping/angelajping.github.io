@@ -8,15 +8,15 @@ dates: "Free Time"
 role: "Designer"
 tools: "CAD, 3D printing"
 summary: "A makeup organizer shaped like a bunny."
-cover: /images/paintingorganizer.png
+cover: /images/paintingorganizer.jpg
 images:
-  - src: /images/originalorganizer.png
+  - src: /images/originalorganizer.jpg
     alt: "Original 3D Printed Organizer"
     caption: "Original 3D Printed Organizer"
-  - src: /images/paintingorganizer.png
+  - src: /images/paintingorganizer.jpg
     alt: "Painting the Organizer"
     caption: "Painting the Organizer"
-  - src: /images/finalorganizer.png
+  - src: /images/finalorganizer.jpg
     alt: "The Final Organizer"
     caption: "The Final Organizer"
 # Example once you have photos (put files in /images):
